@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light/dark surface tokens */
+:root { --bg: 255 255 255; --fg: 17 24 39; --muted: 107 114 128; --border: 229 231 235; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: 17 24 39; --fg: 243 244 246; --muted: 156 163 175; --border: 55 65 81; }
+}
+body { background-color: rgb(var(--bg)); color: rgb(var(--fg)); }
+.border-token { border-color: rgb(var(--border)); }
+.text-muted-foreground { color: rgb(var(--muted)); }
+.bg-muted\/40 { background-color: rgba(var(--muted), 0.08); }
